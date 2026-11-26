@@ -3,7 +3,9 @@
 **Goal:** One app for gyms to run members: sign-up, membership plans, recurring payments,
 and door/access control.
 
-**Phase:** Planning
+**Phase:** Built — ready for hands-on testing with sample data
+
+**Code:** github.com/sam412162-spec/Horizen-Appp (`horizen-app/` Expo app, `horizen-backend/` Node + Postgres + Paystack)
 
 ## MVP scope
 - [ ] Member sign-up + profile (photo for front-desk check)
@@ -35,3 +37,4 @@ and door/access control.
 
 ## Log
 - 2026-11-02 — Project file created.
+- 2026-11-26 — Status check: app runs (onboarding → login → home with QR check-in, membership, classes tabs) on sample data; backend 24/24 tests pass; both typecheck clean. Still to build: web admin panel, GymMaster import, password reset, door device hookup, one real Paystack test payment.

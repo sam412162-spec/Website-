@@ -4,7 +4,9 @@
 positions, and identify how to apply to each one (company site, job board, email) —
 then help submit.
 
-**Phase:** Planning
+**Phase:** Early prototype — job-browsing UI built; CV rewrite / apply flow not started
+
+**Code:** github.com/sam412162-spec/Applied- (Expo + Supabase). Newest work is on branch `claude/testable-app-version-gf4acl`, not yet merged to `main`.
 
 ## MVP scope
 - [ ] CV upload (PDF/DOCX) → parse into structured profile
@@ -36,3 +38,4 @@ then help submit.
 
 ## Log
 - 2026-11-02 — Project file created.
+- 2026-11-26 — Status check: app builds, typechecks, shows sign-in screen. Sign-in needs live Supabase (couldn't reach it from the cloud sandbox). Home/Search/Saved use mock job data; only Profile talks to the database. No CV upload/rewrite or apply flow yet.
