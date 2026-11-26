@@ -38,3 +38,4 @@ and door/access control.
 ## Log
 - 2026-11-02 — Project file created.
 - 2026-11-26 — Status check: app runs (onboarding → login → home with QR check-in, membership, classes tabs) on sample data; backend 24/24 tests pass; both typecheck clean. Still to build: web admin panel, GymMaster import, password reset, door device hookup, one real Paystack test payment.
+- 2026-11-26 — Rebranded app to "More than movement" (terracotta #AA7155, sand #C6AD9D, ink). Cover on start screen, swirl pattern on all screens. On Horizen-Appp branch `claude/amazing-ride-4esmf3`, not merged to main yet.
