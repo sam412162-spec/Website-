@@ -33,6 +33,8 @@ then help submit.
 ## Ideas / Later
 - Interview prep from the job description
 - Follow-up reminders after X days
+- Awareness reels plan: see `applied-reels.md`
 
 ## Log
 - 2026-11-02 — Project file created.
+- 2026-11-29 — Wrote pre-launch awareness reel scripts (projects/applied-reels.md); needs a waitlist page to point them at.
