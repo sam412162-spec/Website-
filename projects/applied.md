@@ -28,7 +28,7 @@ then help submit.
 5. Beta with 10 real job seekers
 
 ## Decisions
-- _none yet_
+- 2026-11-30: Pre-sell as a paid pilot before Feb (see `nomad.md`). Sell the outcome manually now: CV rewrite + 10 tailored applications for R350, paid upfront, delivered in 3 days.
 
 ## Ideas / Later
 - Interview prep from the job description
@@ -36,3 +36,4 @@ then help submit.
 
 ## Log
 - 2026-11-02 — Project file created.
+- 2026-11-30: Pre-sell pilot decided as part of the nomad plan.

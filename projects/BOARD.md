@@ -1,15 +1,16 @@
 # Project Board
 
-_Updated: 2026-11-02_
+_Updated: 2026-11-30_
 
 | Project | Phase | Last done | Next action |
 |---|---|---|---|
-| **Horizon** — gym app | Planning | Project file created | Pick the access-control hardware/method (QR, NFC, PIN) and payment provider |
-| **Applied** — job seeking | Planning | Project file created | Define the MVP flow: upload CV → rewrite → find 10 matching jobs |
-| **Website Studio** — sites for businesses | Setup | Template sources list compiled | Choose one starter stack and build the first demo site for a target niche |
+| **Horizon**: gym app | Pre-selling | Paid-pilot approach chosen | Week 7: pitch the R2,000 paid pilot to 3 gyms |
+| **Applied**: job seeking | Pre-selling | Manual service pre-sale chosen | Week 3: post the CV + 10 applications offer (R350) |
+| **Nomad plan**: R10k by 28 Feb | Week 0 | Plan + skill + agents set up | Build Marco demo (4-hr time-box) |
+| **Website Studio**: sites for businesses | Selling | Restaurants niche + pricing set | Pitch Marco with the demo |
 
 ## Focus this week
-- [ ] Decide which project is #1 priority right now
+- [x] #1 priority: cash. R10k by 28 Feb via the nomad plan (`projects/nomad.md`)
 
 ## Parked / blocked
 - _nothing yet_

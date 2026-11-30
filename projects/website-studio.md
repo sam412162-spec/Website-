@@ -3,7 +3,7 @@
 **Goal:** Produce good-looking, non-generic websites for local businesses fast, and sell
 them through outreach.
 
-**Phase:** Setup
+**Phase:** Selling
 
 ## The fast-production playbook
 1. **Pick a niche** (e.g. gyms, barbers, cafés, trades, dentists). One niche = one
@@ -31,13 +31,13 @@ them through outreach.
 - [ ] Mobile checked by hand
 
 ## Client pipeline
-| Business | Niche | Stage (lead / demo built / pitched / won / live) | Link | Notes |
+| Business | Niche | Stage (lead / demo built / pitched / deposit / paid / live) | Link | Notes |
 |---|---|---|---|---|
-| | | | | |
+| Marco | Restaurant | lead | (demo link once built) | Outdated site. First deal of the nomad plan. Target Business package R5,500 (floor R3,500 Starter) + R350/mo care. Next: build 4-hr demo |
 
 ## Open decisions
-- [ ] First niche to target
-- [ ] Pricing (one-off build + monthly hosting/care plan?)
+- [x] First niche to target: restaurants (Marco first). Decided 2026-11-30
+- [x] Pricing: fixed packages R3,500 / R5,500 / R8,500+ and care R350/mo, 50% deposit. See `nomad.md`. Decided 2026-11-30
 - [ ] Outreach channel: email, Instagram DM, walk-in
 
 ## Decisions
@@ -45,3 +45,4 @@ them through outreach.
 
 ## Log
 - 2026-11-02 — Project file + template sources created.
+- 2026-11-30: Restaurants chosen as first niche; Marco added; pricing packages set (see nomad.md).
