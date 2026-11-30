@@ -18,7 +18,7 @@ Read the pricing section of `projects/nomad.md` and the pipeline row first.
 5. Floor is Starter R3,500. Offers below it are declined politely. Accepted scope + paid deposit = price locked; extras are quoted separately.
 6. "I'll pay when it's live" is never accepted. The final 50% comes first, then go-live.
 
-## Haggling replies
+## Haggling replies (before scope is accepted; after the deposit the price is locked)
 Acknowledge, hold the price, offer a smaller package or a scope cut, and keep it warm. Example:
 "I get it, budgets are tight. The R5,500 covers the menu page, booking form and SEO. If we
 start with the Starter at R3,500 (homepage + WhatsApp + maps), we can add the menu page later."

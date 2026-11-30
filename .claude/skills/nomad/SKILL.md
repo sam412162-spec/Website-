@@ -33,10 +33,11 @@ Only spawn an agent when Sam asks for that kind of output. Do short things inlin
   `nomad.md` plan table whose dates contain today, and m = that row's cash milestone. Then say
   ahead or behind (R and %), and give the weighted pipeline: **unpaid balance only** (deal value
   minus cash already received) × odds by stage (lead 5%, demo built 20%, pitched 35%,
-  deposit 90%, paid/live 0%). End with **the one action that moves the most rands this week**.
+  deposit 90%, paid/live 0%). If the last Friday review triggered rescue mode (see kill/keep rules), say so. End with **the one action that moves the most rands this week**.
 - **"plan my day/week"** → Ask for this week's hours if not given (cap 20). Plan the remaining days
   only. Carry-over first: anything overdue from earlier weeks (especially uncollected money) beats
-  this week's row. Then take this week's row from the plan table. Format:
+  this week's row. Then take this week's row from the plan table, unless rescue mode is on (kill/keep rules in
+  `nomad.md`): then only collecting money and local website outreach. Format:
   a time block, the task, and the rand it's tied to. Max 3 tasks a day. Selling first, building second.
 - **"I got paid R… from …"** → Ask for the channel (EFT, Yoco, Upwork…) if it's missing. Then:
   1. ledger row (date, client, what, channel, amount) + new total in `nomad.md`
